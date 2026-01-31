@@ -1,0 +1,199 @@
+/**
+ * Smart CV Builder - Simple Clean Template
+ * Inspired by professional academic CVs - no photo, clean sections
+ */
+
+.cv-template.simple-1 {
+    --cv-primary: #2b6cb0;
+    --cv-accent: #3182ce;
+    --cv-text: #1a202c;
+    --cv-text-light: #4a5568;
+    --cv-border: #e2e8f0;
+    --cv-bg: #ffffff;
+
+    font-family: 'Calibri', 'Segoe UI', sans-serif;
+    background: var(--cv-bg);
+    color: var(--cv-text);
+    padding: 40px 50px;
+    line-height: 1.5;
+}
+
+/* Header - Name centered with title */
+.simple-1 .cv-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--cv-primary);
+}
+
+.simple-1 .cv-name {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--cv-primary);
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+.simple-1 .cv-title {
+    font-size: 16px;
+    color: var(--cv-accent);
+    font-weight: 400;
+    font-style: italic;
+}
+
+/* Contact Info - Single row */
+.simple-1 .cv-contact {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.simple-1 .cv-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--cv-text-light);
+}
+
+.simple-1 .cv-contact-item i {
+    color: var(--cv-primary);
+    font-size: 12px;
+}
+
+/* Sections */
+.simple-1 .cv-section {
+    margin-bottom: 22px;
+}
+
+.simple-1 .cv-section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--cv-primary);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--cv-border);
+    margin-bottom: 12px;
+}
+
+/* Profile Summary */
+.simple-1 .cv-profile {
+    font-size: 13px;
+    color: var(--cv-text);
+    text-align: justify;
+    line-height: 1.7;
+}
+
+/* Experience & Education Entries */
+.simple-1 .cv-entry {
+    margin-bottom: 16px;
+}
+
+.simple-1 .cv-entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 3px;
+}
+
+.simple-1 .cv-entry-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--cv-text);
+}
+
+.simple-1 .cv-entry-date {
+    font-size: 12px;
+    color: var(--cv-text-light);
+    text-align: right;
+}
+
+.simple-1 .cv-entry-location {
+    font-size: 12px;
+    color: var(--cv-text-light);
+    font-style: italic;
+}
+
+.simple-1 .cv-entry-subtitle {
+    font-size: 13px;
+    color: var(--cv-accent);
+    font-style: italic;
+    margin-bottom: 5px;
+}
+
+.simple-1 .cv-entry-description {
+    font-size: 12px;
+    color: var(--cv-text-light);
+    line-height: 1.6;
+}
+
+.simple-1 .cv-entry-description ul {
+    margin: 4px 0;
+    padding-left: 18px;
+}
+
+.simple-1 .cv-entry-description li {
+    margin-bottom: 3px;
+}
+
+/* Skills - Simple tags */
+.simple-1 .cv-skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.simple-1 .cv-skill-item {
+    background: rgba(43, 108, 176, 0.08);
+    color: var(--cv-primary);
+    padding: 5px 14px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Awards */
+.simple-1 .cv-award {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px dotted var(--cv-border);
+    font-size: 13px;
+}
+
+.simple-1 .cv-award:last-child {
+    border-bottom: none;
+}
+
+.simple-1 .cv-award-title {
+    color: var(--cv-text);
+}
+
+.simple-1 .cv-award-year {
+    color: var(--cv-text-light);
+    font-weight: 500;
+}
+
+/* Social Links */
+.simple-1 .cv-social-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.simple-1 .cv-social-link {
+    color: var(--cv-primary);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.simple-1 .cv-social-link:hover {
+    text-decoration: underline;
+}

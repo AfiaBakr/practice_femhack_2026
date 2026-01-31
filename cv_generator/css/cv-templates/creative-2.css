@@ -1,0 +1,278 @@
+/**
+ * Smart CV Builder - Creative Modern Template
+ * Teal accent with left border, photo top-right, section underlines
+ */
+
+.cv-template.creative-2 {
+    --cv-primary: #234e52;
+    --cv-accent: #319795;
+    --cv-text: #1a202c;
+    --cv-text-light: #4a5568;
+    --cv-border: #e2e8f0;
+    --cv-bg: #ffffff;
+
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    background: var(--cv-bg);
+    color: var(--cv-text);
+    padding: 35px 45px;
+    line-height: 1.5;
+    border-left: 6px solid var(--cv-accent);
+}
+
+/* Header */
+.creative-2 .cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--cv-border);
+}
+
+.creative-2 .cv-header-info {
+    flex: 1;
+}
+
+.creative-2 .cv-name {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--cv-primary);
+    margin-bottom: 4px;
+}
+
+.creative-2 .cv-title {
+    font-size: 14px;
+    color: var(--cv-accent);
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* Photo - Top right */
+.creative-2 .cv-picture {
+    width: 85px;
+    height: 85px;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 3px solid var(--cv-accent);
+    flex-shrink: 0;
+    margin-left: 20px;
+}
+
+.creative-2 .cv-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contact Info */
+.creative-2 .cv-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 12px;
+}
+
+.creative-2 .cv-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--cv-text-light);
+}
+
+.creative-2 .cv-contact-item i {
+    color: var(--cv-accent);
+    font-size: 11px;
+}
+
+/* Sections */
+.creative-2 .cv-section {
+    margin-bottom: 20px;
+}
+
+.creative-2 .cv-section-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--cv-primary);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--cv-accent);
+    display: inline-block;
+    padding-right: 40px;
+}
+
+/* Profile */
+.creative-2 .cv-profile {
+    font-size: 13px;
+    color: var(--cv-text);
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* Experience & Education */
+.creative-2 .cv-entry {
+    margin-bottom: 16px;
+}
+
+.creative-2 .cv-entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 3px;
+}
+
+.creative-2 .cv-entry-company {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--cv-primary);
+}
+
+.creative-2 .cv-entry-date {
+    font-size: 11px;
+    color: var(--cv-accent);
+    font-weight: 500;
+}
+
+.creative-2 .cv-entry-location {
+    font-size: 11px;
+    color: var(--cv-text-light);
+}
+
+.creative-2 .cv-entry-title {
+    font-size: 13px;
+    color: var(--cv-text-light);
+    font-style: italic;
+    margin-bottom: 5px;
+}
+
+.creative-2 .cv-entry-description {
+    font-size: 12px;
+    color: var(--cv-text-light);
+    line-height: 1.6;
+    padding-left: 12px;
+    border-left: 2px solid var(--cv-border);
+}
+
+.creative-2 .cv-entry-description ul {
+    margin: 4px 0;
+    padding-left: 16px;
+}
+
+.creative-2 .cv-entry-description li {
+    margin-bottom: 3px;
+}
+
+/* Skills - Two columns with categories */
+.creative-2 .cv-skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 30px;
+}
+
+.creative-2 .cv-skill-category {
+    margin-bottom: 10px;
+}
+
+.creative-2 .cv-skill-category-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--cv-primary);
+    margin-bottom: 6px;
+}
+
+.creative-2 .cv-skill-list {
+    font-size: 12px;
+    color: var(--cv-text-light);
+}
+
+.creative-2 .cv-skill-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+.creative-2 .cv-skill-item::before {
+    content: '−';
+    color: var(--cv-accent);
+}
+
+/* Certificates */
+.creative-2 .cv-certificates {
+    font-size: 12px;
+    color: var(--cv-text);
+}
+
+.creative-2 .cv-certificate-item {
+    display: inline;
+}
+
+.creative-2 .cv-certificate-item::after {
+    content: ' • ';
+    color: var(--cv-accent);
+}
+
+.creative-2 .cv-certificate-item:last-child::after {
+    content: '';
+}
+
+/* Languages */
+.creative-2 .cv-languages {
+    display: flex;
+    gap: 20px;
+    font-size: 12px;
+}
+
+.creative-2 .cv-language-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.creative-2 .cv-language-name {
+    color: var(--cv-text);
+}
+
+.creative-2 .cv-language-level {
+    color: var(--cv-accent);
+    font-size: 11px;
+}
+
+/* Awards */
+.creative-2 .cv-award {
+    font-size: 12px;
+    margin-bottom: 6px;
+    display: flex;
+    gap: 8px;
+}
+
+.creative-2 .cv-award-title {
+    color: var(--cv-primary);
+}
+
+.creative-2 .cv-award-meta {
+    color: var(--cv-text-light);
+    font-style: italic;
+}
+
+/* Social Links */
+.creative-2 .cv-social-links {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.creative-2 .cv-social-link {
+    color: var(--cv-accent);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.creative-2 .cv-social-link i {
+    font-size: 14px;
+}
+
+.creative-2 .cv-social-link:hover {
+    color: var(--cv-primary);
+}

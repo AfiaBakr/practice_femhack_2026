@@ -1,0 +1,314 @@
+/**
+ * Smart CV Builder - Authentication Styles
+ * Login, Signup, and Auth page styling
+ */
+
+/* ========================================
+   Auth Container
+   ======================================== */
+.auth-container {
+    min-height: calc(100vh - 200px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background: var(--bg-primary);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-xl);
+    overflow: hidden;
+}
+
+.auth-card:hover {
+    transform: none;
+}
+
+/* ========================================
+   Auth Header
+   ======================================== */
+.auth-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: var(--spacing-xl);
+    text-align: center;
+}
+
+.auth-header h2 {
+    margin-bottom: var(--spacing-xs);
+    font-size: 1.75rem;
+}
+
+.auth-header p {
+    opacity: 0.9;
+    margin-bottom: 0;
+}
+
+.auth-icon {
+    width: 70px;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-md);
+    font-size: 1.75rem;
+}
+
+/* ========================================
+   Auth Body
+   ======================================== */
+.auth-body {
+    padding: var(--spacing-xl);
+}
+
+.auth-body .form-group {
+    margin-bottom: var(--spacing-lg);
+}
+
+.auth-body .form-label {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.auth-body .form-label i {
+    color: var(--primary-color);
+}
+
+.auth-body .form-control {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+}
+
+/* ========================================
+   Password Toggle
+   ======================================== */
+.password-wrapper {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0;
+    font-size: 1rem;
+}
+
+.password-toggle:hover {
+    color: var(--primary-color);
+}
+
+/* ========================================
+   Auth Buttons
+   ======================================== */
+.auth-btn {
+    width: 100%;
+    padding: 0.875rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+}
+
+.auth-btn-primary {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    border: none;
+    color: white;
+}
+
+.auth-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.auth-btn-primary:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ========================================
+   Auth Footer
+   ======================================== */
+.auth-footer {
+    padding: var(--spacing-lg) var(--spacing-xl);
+    background: var(--bg-secondary);
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+}
+
+.auth-footer p {
+    margin-bottom: 0;
+    color: var(--text-secondary);
+}
+
+.auth-footer a {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   Auth Tabs
+   ======================================== */
+.auth-tabs {
+    display: flex;
+    border-bottom: 2px solid var(--border-color);
+    margin-bottom: var(--spacing-lg);
+}
+
+.auth-tab {
+    flex: 1;
+    padding: var(--spacing-md);
+    text-align: center;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    border: none;
+    background: none;
+    position: relative;
+    transition: color var(--transition-fast);
+}
+
+.auth-tab:hover {
+    color: var(--primary-color);
+}
+
+.auth-tab.active {
+    color: var(--primary-color);
+}
+
+.auth-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+}
+
+/* ========================================
+   Social Login
+   ======================================== */
+.auth-divider {
+    display: flex;
+    align-items: center;
+    margin: var(--spacing-lg) 0;
+    color: var(--text-muted);
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border-color);
+}
+
+.auth-divider span {
+    padding: 0 var(--spacing-md);
+    font-size: 0.875rem;
+}
+
+/* ========================================
+   Remember Me & Forgot Password
+   ======================================== */
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.auth-options .form-check {
+    margin-bottom: 0;
+}
+
+.auth-options .form-check-label {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.forgot-password {
+    font-size: 0.875rem;
+    color: var(--primary-color);
+}
+
+/* ========================================
+   Validation States
+   ======================================== */
+.auth-body .is-valid {
+    border-color: var(--success-color);
+}
+
+.auth-body .is-invalid {
+    border-color: var(--error-color);
+}
+
+.auth-body .valid-feedback {
+    color: var(--success-color);
+}
+
+.auth-body .invalid-feedback {
+    display: block;
+    margin-top: var(--spacing-xs);
+}
+
+/* ========================================
+   Loading State
+   ======================================== */
+.auth-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+}
+
+.auth-loading .spinner-border {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+/* ========================================
+   Responsive Adjustments
+   ======================================== */
+@media (max-width: 576px) {
+    .auth-container {
+        padding: var(--spacing-md);
+    }
+
+    .auth-card {
+        border-radius: var(--radius-lg);
+    }
+
+    .auth-header {
+        padding: var(--spacing-lg);
+    }
+
+    .auth-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .auth-body {
+        padding: var(--spacing-lg);
+    }
+
+    .auth-footer {
+        padding: var(--spacing-md) var(--spacing-lg);
+    }
+}

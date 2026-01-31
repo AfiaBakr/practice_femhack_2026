@@ -1,0 +1,465 @@
+/**
+ * Smart CV Builder - Form Steps Styles
+ * Multi-step form navigation and form sections
+ */
+
+/* ========================================
+   Step Navigator
+   ======================================== */
+.step-navigator {
+    background: var(--bg-primary);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.step-list {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: relative;
+}
+
+.step-list::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 40px;
+    right: 40px;
+    height: 2px;
+    background: var(--border-color);
+    z-index: 0;
+}
+
+.step-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    flex: 1;
+}
+
+.step-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    background: var(--bg-tertiary);
+    border: 2px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    transition: all var(--transition-normal);
+    cursor: pointer;
+}
+
+.step-circle:hover {
+    border-color: var(--primary-light);
+    color: var(--primary-color);
+}
+
+.step-item.active .step-circle {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    border-color: var(--primary-color);
+    color: white;
+}
+
+.step-item.completed .step-circle {
+    background: var(--success-color);
+    border-color: var(--success-color);
+    color: white;
+}
+
+.step-label {
+    margin-top: var(--spacing-sm);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-align: center;
+    max-width: 80px;
+}
+
+.step-item.active .step-label {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.step-item.completed .step-label {
+    color: var(--success-color);
+}
+
+/* ========================================
+   Progress Bar
+   ======================================== */
+.step-progress {
+    height: 4px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+    margin-top: var(--spacing-lg);
+    overflow: hidden;
+}
+
+.step-progress-bar {
+    height: 100%;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    border-radius: var(--radius-full);
+    transition: width var(--transition-normal);
+}
+
+/* ========================================
+   Form Container
+   ======================================== */
+.form-container {
+    background: var(--bg-primary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+}
+
+.form-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: var(--spacing-lg) var(--spacing-xl);
+}
+
+.form-header h3 {
+    margin-bottom: var(--spacing-xs);
+}
+
+.form-header p {
+    opacity: 0.9;
+    margin-bottom: 0;
+}
+
+.form-body {
+    padding: var(--spacing-xl);
+}
+
+/* ========================================
+   Form Sections
+   ======================================== */
+.form-section {
+    display: none;
+}
+
+.form-section.active {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.form-section-title {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.form-section-title i {
+    color: var(--primary-color);
+}
+
+/* ========================================
+   Form Row
+   ======================================== */
+.form-row {
+    display: flex;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.form-row > .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+/* ========================================
+   Form Group
+   ======================================== */
+.form-group {
+    margin-bottom: var(--spacing-lg);
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: var(--spacing-xs);
+    color: var(--text-primary);
+}
+
+.form-group .required::after {
+    content: ' *';
+    color: var(--error-color);
+}
+
+.form-group .form-hint {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-top: var(--spacing-xs);
+}
+
+/* ========================================
+   Dynamic Lists (Education, Skills, etc.)
+   ======================================== */
+.dynamic-list {
+    margin-bottom: var(--spacing-lg);
+}
+
+.dynamic-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.dynamic-list-item {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
+    position: relative;
+}
+
+.dynamic-list-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-md);
+}
+
+.dynamic-list-item-title {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.dynamic-list-item-actions {
+    display: flex;
+    gap: var(--spacing-xs);
+}
+
+.dynamic-list-item-actions .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+}
+
+.add-item-btn {
+    width: 100%;
+    border: 2px dashed var(--border-color);
+    background: transparent;
+    color: var(--primary-color);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.add-item-btn:hover {
+    border-color: var(--primary-color);
+    background: rgba(102, 126, 234, 0.05);
+}
+
+.add-item-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   Image Uploader
+   ======================================== */
+.image-uploader {
+    text-align: center;
+    padding: var(--spacing-xl);
+}
+
+.image-preview {
+    width: 150px;
+    height: 150px;
+    border-radius: var(--radius-full);
+    border: 4px solid var(--border-color);
+    margin: 0 auto var(--spacing-lg);
+    overflow: hidden;
+    position: relative;
+    background: var(--bg-tertiary);
+}
+
+.image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-preview-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 3rem;
+}
+
+.image-uploader .form-text {
+    margin-top: var(--spacing-sm);
+}
+
+.image-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    justify-content: center;
+    margin-top: var(--spacing-md);
+}
+
+/* ========================================
+   Rich Text Editor
+   ======================================== */
+.rich-text-editor {
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.rich-text-editor .ql-toolbar {
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+}
+
+.rich-text-editor .ql-container {
+    border: none;
+    min-height: 150px;
+    font-family: var(--font-primary);
+}
+
+.rich-text-editor .ql-editor {
+    padding: var(--spacing-md);
+}
+
+/* ========================================
+   Form Navigation
+   ======================================== */
+.form-navigation {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--spacing-lg) var(--spacing-xl);
+    border-top: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+}
+
+.form-navigation .btn {
+    min-width: 120px;
+}
+
+/* ========================================
+   Review Section
+   ======================================== */
+.review-section {
+    padding: var(--spacing-lg);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.review-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.review-section-title {
+    font-weight: 600;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.review-item {
+    display: flex;
+    margin-bottom: var(--spacing-sm);
+}
+
+.review-item-label {
+    width: 150px;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.review-item-value {
+    flex: 1;
+    color: var(--text-primary);
+}
+
+/* ========================================
+   Responsive Adjustments
+   ======================================== */
+@media (max-width: 768px) {
+    .step-list {
+        flex-wrap: wrap;
+        gap: var(--spacing-md);
+    }
+
+    .step-list::before {
+        display: none;
+    }
+
+    .step-item {
+        flex: 0 0 auto;
+    }
+
+    .step-label {
+        display: none;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-row > .form-group {
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .form-navigation {
+        flex-direction: column-reverse;
+        gap: var(--spacing-md);
+    }
+
+    .form-navigation .btn {
+        width: 100%;
+    }
+
+    .review-item {
+        flex-direction: column;
+    }
+
+    .review-item-label {
+        width: 100%;
+        margin-bottom: var(--spacing-xs);
+    }
+}
+
+@media (max-width: 576px) {
+    .form-header {
+        padding: var(--spacing-md);
+    }
+
+    .form-body {
+        padding: var(--spacing-md);
+    }
+
+    .step-navigator {
+        padding: var(--spacing-md);
+    }
+}

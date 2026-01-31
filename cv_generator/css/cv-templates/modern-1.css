@@ -1,0 +1,323 @@
+/**
+ * Smart CV Builder - Modern Sidebar Template
+ * Two-column with dark sidebar, photo in sidebar, section icons
+ */
+
+.cv-template.modern-1 {
+    --cv-primary: #2d3748;
+    --cv-accent: #718096;
+    --cv-sidebar-bg: #f7fafc;
+    --cv-text: #1a202c;
+    --cv-text-light: #4a5568;
+    --cv-border: #e2e8f0;
+    --cv-bg: #ffffff;
+
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    background: var(--cv-bg);
+    color: var(--cv-text);
+    display: flex;
+    line-height: 1.5;
+    min-height: 100%;
+}
+
+/* Left Sidebar */
+.modern-1 .cv-sidebar {
+    width: 35%;
+    background: var(--cv-sidebar-bg);
+    padding: 35px 25px;
+    border-right: 1px solid var(--cv-border);
+}
+
+/* Photo */
+.modern-1 .cv-picture {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border: 4px solid white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.modern-1 .cv-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Name in Sidebar */
+.modern-1 .cv-sidebar-header {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--cv-border);
+}
+
+.modern-1 .cv-sidebar-name {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cv-primary);
+    margin-bottom: 5px;
+}
+
+.modern-1 .cv-sidebar-title {
+    font-size: 13px;
+    color: var(--cv-accent);
+    font-weight: 500;
+}
+
+/* Sidebar Sections */
+.modern-1 .cv-sidebar-section {
+    margin-bottom: 22px;
+}
+
+.modern-1 .cv-sidebar-section-title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--cv-primary);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--cv-primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.modern-1 .cv-sidebar-section-title i {
+    font-size: 12px;
+}
+
+/* Contact Info */
+.modern-1 .cv-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: var(--cv-text-light);
+}
+
+.modern-1 .cv-contact-item i {
+    width: 24px;
+    height: 24px;
+    background: var(--cv-primary);
+    color: white;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    flex-shrink: 0;
+}
+
+.modern-1 .cv-contact-text {
+    padding-top: 3px;
+    word-break: break-word;
+}
+
+/* Skills */
+.modern-1 .cv-skill-item {
+    margin-bottom: 12px;
+}
+
+.modern-1 .cv-skill-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: var(--cv-text);
+}
+
+.modern-1 .cv-skill-level {
+    color: var(--cv-accent);
+    font-size: 10px;
+}
+
+.modern-1 .cv-skill-bar {
+    height: 5px;
+    background: #e2e8f0;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.modern-1 .cv-skill-progress {
+    height: 100%;
+    background: var(--cv-primary);
+    border-radius: 3px;
+}
+
+/* Languages - Dot rating */
+.modern-1 .cv-language-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.modern-1 .cv-language-dots {
+    display: flex;
+    gap: 3px;
+}
+
+.modern-1 .cv-language-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #e2e8f0;
+}
+
+.modern-1 .cv-language-dot.filled {
+    background: var(--cv-primary);
+}
+
+/* Awards in Sidebar */
+.modern-1 .cv-sidebar-award {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed var(--cv-border);
+}
+
+.modern-1 .cv-sidebar-award:last-child {
+    border-bottom: none;
+}
+
+.modern-1 .cv-sidebar-award-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--cv-text);
+}
+
+.modern-1 .cv-sidebar-award-meta {
+    font-size: 11px;
+    color: var(--cv-accent);
+    font-style: italic;
+}
+
+/* Main Content */
+.modern-1 .cv-main {
+    flex: 1;
+    padding: 35px 30px;
+}
+
+/* Main Header */
+.modern-1 .cv-main-header {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--cv-primary);
+}
+
+.modern-1 .cv-main-name {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--cv-primary);
+    margin-bottom: 5px;
+}
+
+.modern-1 .cv-main-title {
+    font-size: 14px;
+    color: var(--cv-accent);
+}
+
+/* Main Sections */
+.modern-1 .cv-section {
+    margin-bottom: 22px;
+}
+
+.modern-1 .cv-section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--cv-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    background: var(--cv-sidebar-bg);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.modern-1 .cv-section-title i {
+    font-size: 14px;
+}
+
+/* Profile */
+.modern-1 .cv-profile {
+    font-size: 13px;
+    color: var(--cv-text-light);
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* Experience & Education */
+.modern-1 .cv-entry {
+    margin-bottom: 18px;
+    padding-left: 15px;
+    border-left: 3px solid var(--cv-border);
+}
+
+.modern-1 .cv-entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+}
+
+.modern-1 .cv-entry-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--cv-primary);
+}
+
+.modern-1 .cv-entry-date {
+    font-size: 11px;
+    color: var(--cv-accent);
+    font-weight: 500;
+}
+
+.modern-1 .cv-entry-subtitle {
+    font-size: 13px;
+    color: var(--cv-text-light);
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+.modern-1 .cv-entry-location {
+    font-size: 11px;
+    color: var(--cv-accent);
+}
+
+.modern-1 .cv-entry-description {
+    font-size: 12px;
+    color: var(--cv-text-light);
+    line-height: 1.6;
+}
+
+.modern-1 .cv-entry-description ul {
+    margin: 5px 0;
+    padding-left: 18px;
+}
+
+.modern-1 .cv-entry-description li {
+    margin-bottom: 3px;
+}
+
+/* Social Links */
+.modern-1 .cv-social-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--cv-text-light);
+    font-size: 12px;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.modern-1 .cv-social-link i {
+    width: 20px;
+    text-align: center;
+    color: var(--cv-primary);
+}
